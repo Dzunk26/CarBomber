@@ -1,0 +1,506 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\C1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\effect\\bombexplosioneffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\effect\\bombexplosioneffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|c:\\users\\admin\\c1\\assets\\_scripts\\effect\\ieffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\effect\\ieffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\effect\\enemydieeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\effect\\enemydieeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\effect\\effecmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\effect\\effecmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\player\\playerdamagereceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\player\\playerdamagereceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\player\\playerdamagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\player\\playerdamagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\enemy\\enemydamagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\enemy\\enemydamagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\ispawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\ispawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\spawnertimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\spawnertimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\despawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\despawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\weapon\\selfdestroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\weapon\\selfdestroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\road\\roadspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\road\\roadspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\player\\playermoverment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\player\\playermoverment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\player\\playerinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\player\\playerinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\enemy\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\enemy\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\enemy\\enemydamagereceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\enemy\\enemydamagereceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\road\\roaddespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\road\\roaddespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\spawnerdistance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\spawnerdistance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\damagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\damagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\weapon\\bombdamagereceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\weapon\\bombdamagereceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\damagereceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\damagereceiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\weapon\\bombdamagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\weapon\\bombdamagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\weapon\\bombspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\weapon\\bombspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\enemy\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\enemy\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\C1\\assets\\_scripts\\enemy\\followplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF16043B-BEA8-A075-BAD5-5E4B81FE8241}|Assembly-CSharp.csproj|solutionrelative:assets\\_scripts\\enemy\\followplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\FollowPlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\_Scripts\\FollowPlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\EffecProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\_Scripts\\Effect\\EffecProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\UIManager.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\UIManager.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\UIManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:28:53.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EnemyDieEffect.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\EnemyDieEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Effect\\EnemyDieEffect.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\EnemyDieEffect.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Effect\\EnemyDieEffect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T02:35:40.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BombExplosionEffect.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\BombExplosionEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Effect\\BombExplosionEffect.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\BombExplosionEffect.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Effect\\BombExplosionEffect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T02:35:15.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEffect.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\IEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Effect\\IEffect.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\IEffect.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Effect\\IEffect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T02:32:07.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ISpawner.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\ISpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\ISpawner.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\ISpawner.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\ISpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:12:32.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EffecManager.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\EffecManager.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Effect\\EffecManager.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\EffecManager.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Effect\\EffecManager.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:46:30.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EffecProvider.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\EffecProvider.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Effect\\EffecProvider.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Effect\\EffecProvider.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Effect\\EffecProvider.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:45:50.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerDamageSender.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerDamageSender.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Player\\PlayerDamageSender.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerDamageSender.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Player\\PlayerDamageSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:17:19.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BombDamageSender.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Weapon\\BombDamageSender.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Weapon\\BombDamageSender.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Weapon\\BombDamageSender.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Weapon\\BombDamageSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:00:47.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EnemyDamageSender.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\EnemyDamageSender.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Enemy\\EnemyDamageSender.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\EnemyDamageSender.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Enemy\\EnemyDamageSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:01:46.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SelfDestroy.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Weapon\\SelfDestroy.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Weapon\\SelfDestroy.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Weapon\\SelfDestroy.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Weapon\\SelfDestroy.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T07:41:30.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PlayerInput.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerInput.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Player\\PlayerInput.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerInput.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Player\\PlayerInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T06:58:12.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PlayerMoverment.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerMoverment.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Player\\PlayerMoverment.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerMoverment.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Player\\PlayerMoverment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:56:25.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoadSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Road\\RoadSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Road\\RoadSpawner.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Road\\RoadSpawner.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Road\\RoadSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:27:23.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RoadDespawner.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Road\\RoadDespawner.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Road\\RoadDespawner.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Road\\RoadDespawner.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Road\\RoadDespawner.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:27:22.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SpawnerDistance.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\SpawnerDistance.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\SpawnerDistance.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\SpawnerDistance.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\SpawnerDistance.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:27:05.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FollowPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\FollowPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Enemy\\FollowPlayer.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\FollowPlayer.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Enemy\\FollowPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:22:36.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SpawnerTimer.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\SpawnerTimer.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\SpawnerTimer.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\SpawnerTimer.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\SpawnerTimer.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAywDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:46:05.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BombSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Weapon\\BombSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Weapon\\BombSpawner.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Weapon\\BombSpawner.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Weapon\\BombSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:35:16.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EnemySpawner.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\EnemySpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Enemy\\EnemySpawner.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\EnemySpawner.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Enemy\\EnemySpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:31:42.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:48:13.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BombDamageReceiver.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Weapon\\BombDamageReceiver.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Weapon\\BombDamageReceiver.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Weapon\\BombDamageReceiver.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Weapon\\BombDamageReceiver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:37:19.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DamageReceiver.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\DamageReceiver.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\DamageReceiver.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\DamageReceiver.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\DamageReceiver.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:31:09.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EnemyDamageReceiver.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\EnemyDamageReceiver.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Enemy\\EnemyDamageReceiver.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\EnemyDamageReceiver.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Enemy\\EnemyDamageReceiver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:30:37.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerDamageReceiver.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerDamageReceiver.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Player\\PlayerDamageReceiver.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerDamageReceiver.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Player\\PlayerDamageReceiver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:29:08.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DamageSender.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\DamageSender.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\DamageSender.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\DamageSender.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\DamageSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:51:07.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Player\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Player\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Player\\PlayerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:58:03.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FollowPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\FollowPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\FollowPlayer.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\FollowPlayer.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\FollowPlayer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA/wBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:50:13.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EnemyController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\EnemyController.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Enemy\\EnemyController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Enemy\\EnemyController.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Enemy\\EnemyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:31:38.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Despawner.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Despawner.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scripts\\Despawner.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\C1\\Assets\\_Scripts\\Despawner.cs",
+              "RelativeToolTip": "Assets\\_Scripts\\Despawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:31:24.709Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
